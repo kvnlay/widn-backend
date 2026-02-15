@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "singularName": "about",
+    "pluralName": "abouts",
+    "displayName": "About"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "mission": {
+      "type": "blocks"
+    },
+    "vision": {
+      "type": "blocks"
+    },
+    "impactintro": {
+      "type": "blocks"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_homepage_call_to_action_buttons",
+  "info": {
+    "displayName": "Call To Action Button",
+    "icon": "arrowRight"
+  },
+  "options": {},
+  "attributes": {
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
